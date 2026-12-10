@@ -121,6 +121,13 @@ h2{font-family:var(--display);font-weight:500;font-size:clamp(32px,4vw,46px);mar
 .btn-ig{background:linear-gradient(45deg,#f09433,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888);color:#fff}
 .btn-ghost{background:#ffffff14;color:#fff;border:1px solid #ffffff2e}
 .follow{margin-top:28px}.follow b{display:block;font-size:15px;margin-bottom:12px}
+.reviews{margin-top:72px}
+.review-card{background:var(--ink);color:#fff;border-radius:24px;padding:clamp(26px,4vw,44px);display:grid;grid-template-columns:1.4fr auto;gap:24px;align-items:center}
+.review-card h2{color:#fff;margin-top:8px}
+.review-card .kicker{color:#e7cf9f}
+.review-card p{color:#c6d0c7;font-size:16px;line-height:1.65;margin:12px 0 0;max-width:560px}
+.stars{display:flex;gap:4px;margin-top:16px;color:#e7cf9f}.stars svg{width:20px;height:20px}
+@media(max-width:760px){.reviews{margin-top:52px}.review-card{grid-template-columns:1fr;border-radius:18px}.review-card .btn{justify-content:center}}
 /* Footer */
 footer{background:var(--ink);color:#fff;margin-top:90px;padding:56px 0 28px}
 .footer-inner{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:start}
@@ -203,7 +210,7 @@ footer{background:var(--ink);color:#fff;margin-top:90px;padding:56px 0 28px}
 <div class="topbar"><div class="wrap"><span><i></i>Insumos para marroquinería, confección y textil</span><span><i></i>Pedidos directos por WhatsApp</span><span><i></i>Precios de lista + IVA</span></div></div>
 <header><div class="wrap nav">
 <a class="brand" href="#"><span class="logo">TN</span><span><strong>TITONOGA</strong><small>Insumos textiles</small></span></a>
-<div class="navlinks"><a href="#catalogo">Catálogo</a><a href="#contacto">Contacto</a></div>
+<div class="navlinks"><a href="#catalogo">Catálogo</a><a href="#resenas">Reseñas</a><a href="#contacto">Contacto</a></div>
 <button class="cart-button" id="cartButton" onclick="openCart()" aria-label="Abrir carrito"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="lbl">Mi carrito</span><span class="cart-count" id="cartCount">0</span></button>
 </div></header>
 
@@ -242,6 +249,12 @@ footer{background:var(--ink);color:#fff;margin-top:90px;padding:56px 0 28px}
   <div class="grid" id="productGrid"></div>
   <div class="photo-disclaimer">Las fotos son de referencia de cada familia de accesorios y pueden no coincidir exactamente con el modelo, medida o código publicado.</div>
   <div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg><span>Los precios publicados corresponden a la lista del 23/11/2026 y están expresados en pesos argentinos, más IVA. Las hormillas se comercializan por gruesa (144 unidades). Confirmá disponibilidad y precio final al realizar tu pedido.</span></div>
+</section>
+<section class="reviews wrap" id="resenas">
+  <div class="review-card">
+    <div><div class="kicker">Reseñas</div><h2>¿Ya compraste en TITONOGA?</h2><p>Contanos cómo te fue con tu pedido. Tu opinión ayuda a otros talleres y emprendedores a elegir.</p><div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg></div></div>
+    <a class="btn btn-fb" href="https://www.facebook.com/tito.noga.5" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21h3z"/></svg>Dejanos tu reseña en Facebook</a>
+  </div>
 </section>
 </main>
 
